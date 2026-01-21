@@ -8,7 +8,6 @@
 
 - 📫 How to reach me *sharmaganni19@gmail.com*
 
-- ⚡ Fun fact *I am gym boy😅*
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
